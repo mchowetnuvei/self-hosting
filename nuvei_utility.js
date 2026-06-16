@@ -30,11 +30,11 @@ const nuvei_utility = (function (window, document) {
     return getCredentials();
   }
 
-  document.addEventListener("DOMContentLoaded", function(event) {
+  document.addEventListener("DOMContentLoaded", (event) => { return function(event) {
       const stored_merchantId = localStorage.getItem('merchantId');
       const stored_siteId = localStorage.getItem('siteId');
       window.nuvei_credentials = _this.getCredentials();
-  });
+}});
 
 })(window, document);
 
