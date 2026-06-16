@@ -2,7 +2,7 @@ const nuvei_utility = (function (window, document) {
 	
   const _this = this;
 
-  show: (elem) => {
+  function show(elem) {
 	  elem.classList.add('is-visible');
   };
 
